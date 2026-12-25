@@ -1,0 +1,68 @@
+#include <iostream>
+using namespace std;
+#include <cassert>
+#include "TechnicianLists.h"
+int main() {
+    Technician st1(3, Technician::ST);
+    Technician st2(1, Technician::ST);
+    Technician st3(2, Technician::ST);
+    Technician gt1(6, Technician::GT);
+    Technician gt2(4, Technician::GT);
+    Technician gt3(5, Technician::GT);
+    TechnicianLists lists;
+    assert(lists.addFreeTechnician(&st1));
+    assert(lists.addFreeTechnician(&st2));
+    assert(lists.addFreeTechnician(&st3));
+    assert(lists.addFreeTechnician(&gt1));
+    assert(lists.addFreeTechnician(&gt2));
+    assert(lists.addFreeTechnician(&gt3));
+    assert(lists.getNextFreeST()->getID() == 1);
+    assert(lists.getNextFreeGT()->getID() == 4);
+    assert(!lists.addFreeTechnician(&st1));
+    st1.setBusyTestData(20, 8);
+    st2.setBusyTestData(10, 9);
+    st3.setBusyTestData(10, 3);
+    assert(lists.moveFreeToBusy(&st1));
+    assert(lists.moveFreeToBusy(&st2));
+    assert(lists.moveFreeToBusy(&st3));
+    assert(st1.getStatus() == Technician::BUSY);
+    assert(st2.getStatus() == Technician::BUSY);
+    assert(st3.getStatus() == Technician::BUSY);
+    assert(lists.getNextBusy() == &st3);
+    assert(lists.removeNextBusy() == &st3);
+    TechnicianLists busyTest;
+    Technician b1(10, Technician::ST);
+    Technician b2(11, Technician::GT);
+    Technician b3(12, Technician::ST);
+    b1.setBusyTestData(15, 7);
+    b2.setBusyTestData(15, 2);
+    b3.setBusyTestData(12, 9);
+    assert(busyTest.moveFreeToBusy(&b1) == false);
+    assert(busyTest.addFreeTechnician(&b1));
+    assert(busyTest.addFreeTechnician(&b2));
+    assert(busyTest.addFreeTechnician(&b3));
+    assert(busyTest.moveFreeToBusy(&b1));
+    assert(busyTest.moveFreeToBusy(&b2));
+    assert(busyTest.moveFreeToBusy(&b3));
+    assert(busyTest.getNextBusy() == &b3);
+    assert(busyTest.removeNextBusy() == &b3);
+    assert(busyTest.getNextBusy() == &b2);
+    TechnicianLists transferTest;
+    Technician samePointer(20, Technician::ST);
+    assert(transferTest.addFreeTechnician(&samePointer));
+    assert(transferTest.moveFreeToBusy(&samePointer));
+    assert(transferTest.isInAnyList(&samePointer));
+    assert(transferTest.busySize() == 1);
+    assert(transferTest.moveBusyToFree(&samePointer));
+    assert(samePointer.getStatus() == Technician::FREE);
+    assert(transferTest.getNextFreeST() == &samePointer);
+    assert(transferTest.busySize() == 0);
+    TechnicianLists emptyTest;
+    assert(emptyTest.removeNextFreeST() == 0);
+    assert(emptyTest.removeNextFreeGT() == 0);
+    assert(emptyTest.removeNextBusy() == 0);
+    assert(!emptyTest.moveFreeToBusy(&samePointer));
+    assert(!emptyTest.moveBusyToFree(&samePointer));
+   cout << "All Technician module tests passed." << endl;
+    return 0;
+}

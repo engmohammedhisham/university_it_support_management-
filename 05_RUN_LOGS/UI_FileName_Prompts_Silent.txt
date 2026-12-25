@@ -1,0 +1,11 @@
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: Input file name [sample_input.txt]: Output file name [output.txt]: 
+Input loaded successfully.
+Total tickets: 4
+Silent Mode
+Simulation Starts...
+
+Simulation ends.
+Output file created: custom_result.txt

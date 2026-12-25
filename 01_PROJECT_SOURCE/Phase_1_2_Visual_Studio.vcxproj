@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}</ProjectGuid>
+    <RootNamespace>Phase_1_2_Visual_Studio</RootNamespace>
+    <ProjectName>Phase_1_2_Visual_Studio</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)build\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)build\obj\$(Configuration)\</IntDir>
+    <TargetName>Phase_1_2_Visual_Studio</TargetName>
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)build\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)build\obj\$(Configuration)\</IntDir>
+    <TargetName>Phase_1_2_Visual_Studio</TargetName>
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalIncludeDirectories>$(ProjectDir)include\core;$(ProjectDir)include\lab;$(ProjectDir)include\lists;$(ProjectDir)include\system;$(ProjectDir)include\ui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <AdditionalIncludeDirectories>$(ProjectDir)include\core;$(ProjectDir)include\lab;$(ProjectDir)include\lists;$(ProjectDir)include\system;$(ProjectDir)include\ui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="include\core\Ticket.h" />
+    <ClInclude Include="include\core\Location.h" />
+    <ClInclude Include="include\core\ProblemConfiguration.h" />
+    <ClInclude Include="include\core\CancellationRecord.h" />
+    <ClInclude Include="include\lab\Queue.h" />
+    <ClInclude Include="include\lab\PriorityQueue.h" />
+    <ClInclude Include="include\lists\AllRequests.h" />
+    <ClInclude Include="include\lists\AllTickets.h" />
+    <ClInclude Include="include\lists\AllTechnicians.h" />
+    <ClInclude Include="include\lists\WaitingNR.h" />
+    <ClInclude Include="include\lists\WaitingSR.h" />
+    <ClInclude Include="include\lists\WaitingUR.h" />
+    <ClInclude Include="include\lists\CompletedTickets.h" />
+    <ClInclude Include="include\lists\CancelledTickets.h" />
+    <ClInclude Include="include\lists\TechnicianLists.h" />
+    <ClInclude Include="include\system\Technician.h" />
+    <ClInclude Include="include\system\ITUnit.h" />
+    <ClInclude Include="include\system\Organizer.h" />
+    <ClInclude Include="include\system\FileLoader.h" />
+    <ClInclude Include="include\ui\UI.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\core\Ticket.cpp" />
+    <ClCompile Include="src\core\Location.cpp" />
+    <ClCompile Include="src\core\ProblemConfiguration.cpp" />
+    <ClCompile Include="src\core\CancellationRecord.cpp" />
+    <ClCompile Include="src\system\Technician.cpp" />
+    <ClCompile Include="src\lists\TechnicianLists.cpp" />
+    <ClCompile Include="src\system\ITUnit.cpp" />
+    <ClCompile Include="src\system\Organizer.cpp" />
+    <ClCompile Include="src\system\FileLoader.cpp" />
+    <ClCompile Include="src\ui\UI.cpp" />
+    <ClCompile Include="src\main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="sample_input.txt" />
+    <None Include="README_AR.txt" />
+    <None Include="TESTS_STATUS.txt" />
+    <None Include="tests\TicketModuleTests.cpp" />
+    <None Include="tests\TechnicianModuleTests.cpp" />
+    <None Include="tests\Phase12IntegrationTests.cpp" />
+    <None Include="tests\TicketTestsMain.cpp" />
+    <None Include="tests\*.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

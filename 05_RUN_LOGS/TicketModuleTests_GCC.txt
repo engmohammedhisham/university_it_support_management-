@@ -1,0 +1,10 @@
+Ticket test passed
+Ticket assignment and completion test passed
+Ticket assignment validation test passed
+Waiting NR cancellation test passed
+In-service NR cancellation test passed
+Invalid cancellation tests passed
+FIFO queues test passed
+WaitingNR remove test passed
+Priority queues test passed
+All Ticket Module tests passed.

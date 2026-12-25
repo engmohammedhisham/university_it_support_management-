@@ -1,0 +1,39 @@
+PHASE 2 VALIDATION REPORT
+Target IDE: Visual Studio 2026
+Solution format: Visual Studio 18
+Platform toolset: v145
+Language standard: C++17
+
+VERIFIED IN PREPARATION ENVIRONMENT
+- Full application compilation with GCC C++17: PASS
+- Ticket Module test executable: PASS
+- Technician Module test executable: PASS
+- Phase 2 Integration test executable: PASS
+- Professor sample output: MATCH
+- Interactive and Silent output equivalence: PASS
+- Interactive input/output filename prompts: PASS
+- Accepted cancellation IDs shown in Interactive Mode: PASS
+- Raw Ticket/Technician/int arrays removed outside the allowed Locations structure: PASS
+- 30-request sample simulation: PASS
+
+COVERED PHASE 2 BEHAVIOR
+- Input validation for locations, problem codes, ticket types, and cancellation records.
+- Requests remain in All_Requests until their QT is reached.
+- Cancellation records are processed at their CT in input order.
+- Due services complete and technicians are released before arrivals and cancellations.
+- UR scheduling: PR descending, QT ascending, RID ascending.
+- UR assignment: GT first, then ST.
+- SR assignment: FCFS using ST only.
+- NR assignment: FCFS using GT only.
+- Smallest eligible available technician ID is selected.
+- In-service NR cancellation releases the technician immediately.
+- Cancellation at service completion minute is ignored because completion is processed first.
+- Same-minute arrival and cancellation are processed in the required order.
+- Output rows are sorted by FT, then RID.
+- Required request, completion, cancellation, waiting, resolution, technician busy-time, utilization, and location statistics are written.
+- Interactive and Silent modes use the same simulation engine and generate identical output files.
+- Zero-request input is handled.
+
+VISUAL STUDIO 2026
+The solution and project files are configured for Visual Studio 2026 / v145 / x64 / C++17.
+A native MSVC build was not available in the preparation environment. Please build once on the target Windows installation to confirm that the required MSVC v145 component and Windows SDK are installed.

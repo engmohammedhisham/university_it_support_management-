@@ -1,0 +1,539 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\core\\Location.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\core\\Location.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\Location.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\core\\Location.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\CompletedTickets.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\CompletedTickets.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\ProblemConfiguration.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\core\\ProblemConfiguration.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\system\\Organizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\system\\Organizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\core\\Ticket.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\core\\Ticket.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\Ticket.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\core\\Ticket.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\Phase12IntegrationTests.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:tests\\Phase12IntegrationTests.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\ui\\UI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\ui\\UI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\ui\\UI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\ui\\UI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\Organizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\system\\Organizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\ITUnit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\system\\ITUnit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\FileLoader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\system\\FileLoader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\phase2_professor_sample.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:tests\\phase2_professor_sample.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\TicketModuleTests.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:tests\\TicketModuleTests.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingUR.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\WaitingUR.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingSR.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\WaitingSR.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingNR.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\WaitingNR.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllTickets.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\AllTickets.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\CancelledTickets.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\CancelledTickets.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllTechnicians.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\AllTechnicians.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllRequests.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\AllRequests.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\CancellationRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\core\\CancellationRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lab\\Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lab\\Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lab\\PriorityQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lab\\PriorityQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\sample_input.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:sample_input.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\TechnicianLists.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\lists\\TechnicianLists.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\system\\Technician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:include\\system\\Technician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\Technician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2C7C4B1-6E61-4B3D-9E11-5C0C4B2E7710}|Phase_1_2_Visual_Studio.vcxproj|solutionrelative:src\\system\\Technician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Phase12IntegrationTests.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\Phase12IntegrationTests.cpp",
+              "RelativeDocumentMoniker": "tests\\Phase12IntegrationTests.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\Phase12IntegrationTests.cpp",
+              "RelativeToolTip": "tests\\Phase12IntegrationTests.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:14:00.85Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UI.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\ui\\UI.cpp",
+              "RelativeDocumentMoniker": "src\\ui\\UI.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\ui\\UI.cpp",
+              "RelativeToolTip": "src\\ui\\UI.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:13:50.376Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UI.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\ui\\UI.h",
+              "RelativeDocumentMoniker": "include\\ui\\UI.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\ui\\UI.h",
+              "RelativeToolTip": "include\\ui\\UI.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:13:46.476Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Organizer.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\system\\Organizer.h",
+              "RelativeDocumentMoniker": "include\\system\\Organizer.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\system\\Organizer.h",
+              "RelativeToolTip": "include\\system\\Organizer.h",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAtwBIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:13:20.593Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Organizer.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\Organizer.cpp",
+              "RelativeDocumentMoniker": "src\\system\\Organizer.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\Organizer.cpp",
+              "RelativeToolTip": "src\\system\\Organizer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:13:07.061Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITUnit.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\ITUnit.cpp",
+              "RelativeDocumentMoniker": "src\\system\\ITUnit.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\ITUnit.cpp",
+              "RelativeToolTip": "src\\system\\ITUnit.cpp",
+              "ViewState": "AgIAACMBAAAAAAAAAAAAAF8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:10:21.531Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "phase2_professor_sample.txt",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\phase2_professor_sample.txt",
+              "RelativeDocumentMoniker": "tests\\phase2_professor_sample.txt",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\phase2_professor_sample.txt",
+              "RelativeToolTip": "tests\\phase2_professor_sample.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-21T12:07:07.996Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TicketModuleTests.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\TicketModuleTests.cpp",
+              "RelativeDocumentMoniker": "tests\\TicketModuleTests.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\tests\\TicketModuleTests.cpp",
+              "RelativeToolTip": "tests\\TicketModuleTests.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:06:57.992Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ticket.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\core\\Ticket.cpp",
+              "RelativeDocumentMoniker": "src\\core\\Ticket.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\core\\Ticket.cpp",
+              "RelativeToolTip": "src\\core\\Ticket.cpp",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAD0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:06:13.16Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WaitingUR.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingUR.h",
+              "RelativeDocumentMoniker": "include\\lists\\WaitingUR.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingUR.h",
+              "RelativeToolTip": "include\\lists\\WaitingUR.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:05:59.127Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WaitingSR.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingSR.h",
+              "RelativeDocumentMoniker": "include\\lists\\WaitingSR.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingSR.h",
+              "RelativeToolTip": "include\\lists\\WaitingSR.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:05:55.675Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WaitingNR.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingNR.h",
+              "RelativeDocumentMoniker": "include\\lists\\WaitingNR.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\WaitingNR.h",
+              "RelativeToolTip": "include\\lists\\WaitingNR.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:05:35.58Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompletedTickets.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\CompletedTickets.h",
+              "RelativeDocumentMoniker": "include\\lists\\CompletedTickets.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\CompletedTickets.h",
+              "RelativeToolTip": "include\\lists\\CompletedTickets.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:05:26.559Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CancelledTickets.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\CancelledTickets.h",
+              "RelativeDocumentMoniker": "include\\lists\\CancelledTickets.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\CancelledTickets.h",
+              "RelativeToolTip": "include\\lists\\CancelledTickets.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:05:21.826Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AllTechnicians.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllTechnicians.h",
+              "RelativeDocumentMoniker": "include\\lists\\AllTechnicians.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllTechnicians.h",
+              "RelativeToolTip": "include\\lists\\AllTechnicians.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:04:32.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AllRequests.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllRequests.h",
+              "RelativeDocumentMoniker": "include\\lists\\AllRequests.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllRequests.h",
+              "RelativeToolTip": "include\\lists\\AllRequests.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:04:26.267Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\Ticket.h",
+              "RelativeDocumentMoniker": "include\\core\\Ticket.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\Ticket.h",
+              "RelativeToolTip": "include\\core\\Ticket.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:03:16.539Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProblemConfiguration.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\ProblemConfiguration.h",
+              "RelativeDocumentMoniker": "include\\core\\ProblemConfiguration.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\ProblemConfiguration.h",
+              "RelativeToolTip": "include\\core\\ProblemConfiguration.h",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAtwBUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T12:02:27.43Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Location.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\core\\Location.cpp",
+              "RelativeDocumentMoniker": "src\\core\\Location.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\core\\Location.cpp",
+              "RelativeToolTip": "src\\core\\Location.cpp",
+              "ViewState": "AgIAACkAAAAAAAAAAAAtwDcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T12:02:07.844Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Location.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\Location.h",
+              "RelativeDocumentMoniker": "include\\core\\Location.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\Location.h",
+              "RelativeToolTip": "include\\core\\Location.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T11:59:56.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Queue.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lab\\Queue.h",
+              "RelativeDocumentMoniker": "include\\lab\\Queue.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lab\\Queue.h",
+              "RelativeToolTip": "include\\lab\\Queue.h",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-21T11:57:20.991Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "sample_input.txt",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\sample_input.txt",
+              "RelativeDocumentMoniker": "sample_input.txt",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\sample_input.txt",
+              "RelativeToolTip": "sample_input.txt",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-21T11:38:41.896Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FileLoader.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\FileLoader.cpp",
+              "RelativeDocumentMoniker": "src\\system\\FileLoader.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\FileLoader.cpp",
+              "RelativeToolTip": "src\\system\\FileLoader.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T11:14:57.612Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AllTickets.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllTickets.h",
+              "RelativeDocumentMoniker": "include\\lists\\AllTickets.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\AllTickets.h",
+              "RelativeToolTip": "include\\lists\\AllTickets.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-20T23:40:55.619Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Technician.cpp",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\Technician.cpp",
+              "RelativeDocumentMoniker": "src\\system\\Technician.cpp",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\src\\system\\Technician.cpp",
+              "RelativeToolTip": "src\\system\\Technician.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-20T23:14:26.008Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TechnicianLists.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\TechnicianLists.h",
+              "RelativeDocumentMoniker": "include\\lists\\TechnicianLists.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lists\\TechnicianLists.h",
+              "RelativeToolTip": "include\\lists\\TechnicianLists.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-19T15:38:53.114Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Technician.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\system\\Technician.h",
+              "RelativeDocumentMoniker": "include\\system\\Technician.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\system\\Technician.h",
+              "RelativeToolTip": "include\\system\\Technician.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-19T15:39:13.273Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CancellationRecord.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\CancellationRecord.h",
+              "RelativeDocumentMoniker": "include\\core\\CancellationRecord.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\core\\CancellationRecord.h",
+              "RelativeToolTip": "include\\core\\CancellationRecord.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-19T15:38:21.774Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PriorityQueue.h",
+              "DocumentMoniker": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lab\\PriorityQueue.h",
+              "RelativeDocumentMoniker": "include\\lab\\PriorityQueue.h",
+              "ToolTip": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\include\\lab\\PriorityQueue.h",
+              "RelativeToolTip": "include\\lab\\PriorityQueue.h",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-19T15:38:11.721Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

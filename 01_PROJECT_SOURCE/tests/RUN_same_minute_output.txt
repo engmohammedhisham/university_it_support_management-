@@ -1,0 +1,18 @@
+FT RID QT WT ST AT TID LID
+5 77 3 0 3 3 1 1
+
+Requests: 1 [NR: 1, SR: 0, UR: 0]
+Completed: 1 [NR: 1, SR: 0, UR: 0]
+Cancelled: 0
+Locations: 1
+Technicians: 1 [Specialist: 0, General: 1]
+Average waiting time: 0.00
+Average resolution time: 2.00
+Average busy time: 2.00
+Simulation time: 5
+Average utilisation: 40.00%
+
+Individual busy times: technician 1 = 2; Total = 2 minutes.
+
+Tickets by location:
+Location 1 (LAB): 1

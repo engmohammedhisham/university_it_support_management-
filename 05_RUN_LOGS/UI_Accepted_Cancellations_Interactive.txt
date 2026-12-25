@@ -1,0 +1,91 @@
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: Input file name [sample_input.txt]: Output file name [output.txt]: 
+Input loaded successfully.
+Total tickets: 4
+Interactive Mode - Simulation Starts...
+
+========================================
+Minute: 1
+========================================
+Waiting UR (priority order): None
+Waiting SR (FCFS): None
+Waiting NR (FCFS): None
+Available technicians: ST = 0, GT = 0
+Working technicians:
+  Technician 3 (GT) - Ticket 1 - Finish at 4
+  Technician 2 (GT) - Ticket 3 - Finish at 4
+  Technician 1 (ST) - Ticket 2 - Finish at 6
+Completed ticket IDs (FT, RID order): None
+Accepted cancellations: 0 []
+Press Enter to advance to the next minute...
+========================================
+Minute: 2
+========================================
+Waiting UR (priority order): None
+Waiting SR (FCFS): None
+Waiting NR (FCFS): 4
+Available technicians: ST = 0, GT = 0
+Working technicians:
+  Technician 3 (GT) - Ticket 1 - Finish at 4
+  Technician 2 (GT) - Ticket 3 - Finish at 4
+  Technician 1 (ST) - Ticket 2 - Finish at 6
+Completed ticket IDs (FT, RID order): None
+Accepted cancellations: 0 []
+Press Enter to advance to the next minute...
+========================================
+Minute: 3
+========================================
+Waiting UR (priority order): None
+Waiting SR (FCFS): None
+Waiting NR (FCFS): None
+Available technicians: ST = 0, GT = 0
+Working technicians:
+  Technician 3 (GT) - Ticket 1 - Finish at 4
+  Technician 2 (GT) - Ticket 3 - Finish at 4
+  Technician 1 (ST) - Ticket 2 - Finish at 6
+Completed ticket IDs (FT, RID order): None
+Accepted cancellations: 1 [4]
+Press Enter to advance to the next minute...
+========================================
+Minute: 4
+========================================
+Waiting UR (priority order): None
+Waiting SR (FCFS): None
+Waiting NR (FCFS): None
+Available technicians: ST = 0, GT = 2
+Working technicians:
+  Technician 1 (ST) - Ticket 2 - Finish at 6
+Completed ticket IDs (FT, RID order): 1, 3
+Accepted cancellations: 1 [4]
+Press Enter to advance to the next minute...
+========================================
+Minute: 5
+========================================
+Waiting UR (priority order): None
+Waiting SR (FCFS): None
+Waiting NR (FCFS): None
+Available technicians: ST = 0, GT = 2
+Working technicians:
+  Technician 1 (ST) - Ticket 2 - Finish at 6
+Completed ticket IDs (FT, RID order): 1, 3
+Accepted cancellations: 1 [4]
+Press Enter to advance to the next minute...
+========================================
+Minute: 6
+========================================
+Waiting UR (priority order): None
+Waiting SR (FCFS): None
+Waiting NR (FCFS): None
+Available technicians: ST = 1, GT = 2
+Working technicians:
+  None
+Completed ticket IDs (FT, RID order): 1, 3, 2
+Accepted cancellations: 1 [4]
+Press Enter to advance to the next minute...
+Simulation ended.
+Simulation time: 6
+Completed tickets: 3
+Cancelled tickets: 1
+Output file created: interactive_result.txt

@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\waitingsr.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\core\\ticket.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lab\\queue.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

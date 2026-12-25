@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\src\\core\\cancellationrecord.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\core\\cancellationrecord.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lab\\queue.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

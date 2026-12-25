@@ -1,0 +1,22 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\system\\itunit.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\core\\ticket.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\waitingnr.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lab\\queue.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\waitingsr.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\waitingur.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lab\\priorityqueue.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\technicianlists.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\system\\technician.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\completedtickets.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\lists\\cancelledtickets.h",
+            "c:\\users\\loq\\onedrive\\desktop\\university_it_support_phase2\\university_it_support_phase2_organized\\01_project_source\\include\\core\\problemconfiguration.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

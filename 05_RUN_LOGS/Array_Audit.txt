@@ -1,0 +1,17 @@
+ARRAY AUDIT - 17 December 2026
+
+Checked include/ and src/ for raw Ticket**, Technician**, int* buffers,
+dynamic arrays, and delete[] outside the Locations structure.
+
+Result:
+- Ticket** registry: removed.
+- Technician** registry: removed.
+- Ticket** completedRows temporary array: removed.
+- int* UI ticket-ID buffer: removed.
+- Remaining direct dynamic array: Location* locations in Locations only.
+
+Locations is the explicit array exception in the official project requirements.
+Standard main(int argc, char* argv[]) command-line arguments are not a project
+storage data structure.
+
+PASS

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\build\\obj\\Debug\\ITUnit.h.obj.dt.obj",
+            "outputs": [
+                "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\build\\obj\\Debug\\ITUnit.h.obj.dt.module.json",
+                "C:\\Users\\loq\\OneDrive\\Desktop\\University_IT_Support_Phase2\\University_IT_Support_Phase2_Organized\\01_PROJECT_SOURCE\\build\\obj\\Debug\\ITUnit.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

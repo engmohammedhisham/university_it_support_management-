@@ -1,0 +1,66 @@
+Locations test passed
+ProblemConfiguration test passed
+CancellationRecords test passed
+File loading test passed
+Invalid input test passed
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: 
+Input loaded successfully.
+Total tickets: 4
+Silent Mode
+Simulation Starts...
+
+Simulation ends.
+Output file created: output.txt
+Professor sample scheduling test passed
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: 
+Input loaded successfully.
+Total tickets: 3
+Silent Mode
+Simulation Starts...
+
+Simulation ends.
+Output file created: output.txt
+In-service cancellation test passed
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: 
+Input loaded successfully.
+Total tickets: 1
+Silent Mode
+Simulation Starts...
+
+Simulation ends.
+Output file created: output.txt
+Same-minute arrival/cancellation test passed
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: 
+Input loaded successfully.
+Total tickets: 1
+Silent Mode
+Simulation Starts...
+
+Simulation ends.
+Output file created: output.txt
+Unreleased-request cancellation test passed
+Choose simulation mode:
+I - Interactive Mode
+S - Silent Mode
+Your choice: 
+Input loaded successfully.
+Total tickets: 0
+Silent Mode
+Simulation Starts...
+
+Simulation ends.
+Output file created: output.txt
+Zero-request file test passed
+All Phase 2 integration tests passed.
